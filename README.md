@@ -15,8 +15,8 @@ bash(13849)─┬─wife(13936)
 Weather report: Nemci, Slovenija
 
       \   /     Sunny
-       .-.      +6(3) °C
-    ― (   ) ―   ↙ 4 km/h
+       .-.      +8(6) °C
+    ― (   ) ―   ↘ 4 km/h
        `-’      10 km
       /   \     0.0 mm
 ```
