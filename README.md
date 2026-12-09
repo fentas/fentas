@@ -15,7 +15,7 @@ bash(13849)─┬─wife(13936)
 Weather report: Nemci, Slovenija
 
                 Overcast
-       .--.     +7(5) °C
+       .--.     +8(6) °C
     .-(    ).   ↗ 4 km/h
    (___.__)__)  10 km
                 0.0 mm
