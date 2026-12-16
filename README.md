@@ -15,8 +15,8 @@ bash(13849)─┬─wife(13936)
 Weather report: Nemci, Slovenija
 
      \  /       Partly Cloudy
-   _ /"".-.     +11(9) °C
-     \_(   ).   ↗ 4 km/h
+   _ /"".-.     +9(7) °C
+     \_(   ).   ↑ 4 km/h
      /(___(__)  10 km
                 0.0 mm
 ```
