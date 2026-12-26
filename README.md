@@ -14,11 +14,11 @@ bash(13849)─┬─wife(13936)
 ➜  fentas git:(main) curl wttr.in                                            
 Weather report: Nemci, Slovenija
 
-     \  /       Partly Cloudy
-   _ /"".-.     +12(10) °C
-     \_(   ).   ← 4 km/h
-     /(___(__)  10 km
-                0.0 mm
+      \   /     Sunny
+       .-.      +11(9) °C
+    ― (   ) ―   ↙ 4 km/h
+       `-’      10 km
+      /   \     0.0 mm
 ```
 
 &nbsp;
