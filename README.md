@@ -14,11 +14,11 @@ bash(13849)─┬─wife(13936)
 ➜  fentas git:(main) curl wttr.in                                            
 Weather report: Nemci, Slovenija
 
-       .-.      Light rain
-      (   ).    +11(7) °C
-     (___(__)   ↑ 24 km/h
-      ‘ ‘ ‘ ‘   9 km
-     ‘ ‘ ‘ ‘    0.9 mm
+   _`/"".-.     Patchy rain nearby
+    ,\_(   ).   +8(6) °C
+     /(___(__)  ↑ 12 km/h
+       ‘ ‘ ‘ ‘  10 km
+      ‘ ‘ ‘ ‘   0.1 mm
 ```
 
 &nbsp;
